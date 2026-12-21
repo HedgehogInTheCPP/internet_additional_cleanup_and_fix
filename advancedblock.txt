@@ -615,6 +615,8 @@ www.reverso.net##app-premium-banner-translation
 !
 ya.ru##.SplashscreenDefault
 !
+yandex.ru##._noprint
+!
 mail.yandex.ru##.promozavr-anchor-servicePremiumButton
 !
 market.yandex.ru###\/content\/header\/header\/fortuneWheelBalance
