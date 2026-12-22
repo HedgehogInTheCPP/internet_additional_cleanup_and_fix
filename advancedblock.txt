@@ -616,6 +616,7 @@ www.reverso.net##app-premium-banner-translation
 ya.ru##.SplashscreenDefault
 !
 yandex.ru##._noprint
+yandex.ru##.collapsed-route-panel-form-view__paranja
 !
 mail.yandex.ru##.promozavr-anchor-servicePremiumButton
 !
@@ -657,4 +658,6 @@ holod.media##.holod-article-ad
 www.tiktok.com##.pointer-events-auto
 www.tiktok.com##.launch-popup-sheet-host
 www.tiktok.com##.matrix-smart-wrapper
+!========================================================================================================================================================
+www.mos.ru##.AppAdvertising_container
 !========================================================================================================================================================
