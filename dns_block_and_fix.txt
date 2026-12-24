@@ -11,6 +11,7 @@
 # - technical telemetry for the OSs, applications, and other services (that helps developer improve software performance, reduce resource usage and fix lags, hungs and etc).
 # You need to give me fixes before you ask me to enable that type of lists in our networks!
 # There's some fixes for paranoid lists -> unblock:
+@@||librato-collector.genius.com^
 @@||mqs-log.miui.com^
 @@||activity.windows.com^
 @@||addons.mozilla.org^
